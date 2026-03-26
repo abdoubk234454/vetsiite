@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+  
+    <title>Document</title>
+
+</head>
+<body>
+    <div class="container" id="sign">
+<span>log_in</span>
+<div class="input-container">
+<input type="email" placeholder="enter your E_mail " id="login-email">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 2v.51l-8 6.22-8-6.22V6zM4 18V9.04l7.39 5.74c.18.14.4.21.61.21s.43-.07.61-.21L20 9.03v8.96H4Z"></path>
+</svg>
+</div>
+ 
+<div class="input-container">
+<input type="password" placeholder="enter your password" id="login-password">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M6 22h12c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5S7 4.24 7 7v2H6c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v2H9zm-3 4h12v9h-5v-2.28c.59-.35 1-.99 1-1.72 0-1.1-.9-2-2-2s-2 .9-2 2a2 2 0 0 0 1 1.72V20H6z"></path>
+</svg>
+<input type="checkbox" id="login-toggle" class="password-toggle">
+</div>
+
+<button>log_in</button>
+<div class="links">
+<a style="font-size: 20px;" id="forgot">forgot password?</a>
+<a style="font-size: 20px;" id="sign">sign_in</a></div>
+</div>
+    <div class="sign_in" id="sign_div" style="display: none;">
+    <div class="welcome-section">
+        <h1>welcome to vet clinic!!</h1>
+    </div>
+    <div class="sign_page" style="display: none;">
+        
+<div class="input-container">
+<input type="text" placeholder="enter your user_name" id="signup-username">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"></path>
+</svg>
+</div>
+<div class="input-container">
+<input type="email"placeholder="enter your E_mail" id="signup-email">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 2v.51l-8 6.22-8-6.22V6zM4 18V9.04l7.39 5.74c.18.14.4.21.61.21s.43-.07.61-.21L20 9.03v8.96H4Z"></path>
+</svg>
+</div>
+<div class="input-container">
+<input type="password" placeholder="enter your password" maxlength="40" id="signup-password">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M6 22h12c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5S7 4.24 7 7v2H6c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v2H9zm-3 4h12v9h-5v-2.28c.59-.35 1-.99 1-1.72 0-1.1-.9-2-2-2s-2 .9-2 2a2 2 0 0 0 1 1.72V20H6z"></path>
+</svg>
+<input type="checkbox" id="signup-toggle" maxlength="40" class="password-toggle">
+</div>
+<div class="input-container">
+<input type="password" placeholder="confirm your password" maxlength="40" id="signup-confirm">
+<svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<path d="M6 22h12c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5S7 4.24 7 7v2H6c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v2H9zm-3 4h12v9h-5v-2.28c.59-.35 1-.99 1-1.72 0-1.1-.9-2-2-2s-2 .9-2 2a2 2 0 0 0 1 1.72V20H6z"></path>
+</svg>
+</div>
+<button >sign_up</button>
+</div>
+</div>
+   
+</body>
+<script>
+    // Toggle sign-in form visibility
+    document.addEventListener('DOMContentLoaded', function() {
+        const signLink = document.getElementById('sign');
+        const forgotLink = document.getElementById('forgot');
+        const signDiv = document.getElementById('sign_div');
+        const container = document.querySelector('.container');
+        
+        // Show sign-in form when "sign_in" is clicked
+        signLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            container.style.display = 'none';
+            signDiv.style.display = 'flex';
+            // Show the sign-up form inputs when sign_in is clicked
+            const signPage = signDiv.querySelector('.sign_page');
+            if (signPage) {
+                signPage.style.display = 'block';
+            }
+        });
+        
+        // Show login form when "forgot password?" is clicked
+        forgotLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            signDiv.style.display = 'none';
+            container.style.display = 'flex';
+        });
+        
+        // Password visibility toggle for login form
+        const loginToggle = document.getElementById('login-toggle');
+        const loginPassword = document.getElementById('login-password');
+        
+        if (loginToggle && loginPassword) {
+            loginToggle.addEventListener('change', function() {
+                loginPassword.type = this.checked ? 'text' : 'password';
+            });
+        }
+        
+        // Password visibility toggle for sign-up form
+        const signupToggle = document.getElementById('signup-toggle');
+        const signupPassword = document.getElementById('signup-password');
+        
+        if (signupToggle && signupPassword) {
+            signupToggle.addEventListener('change', function() {
+                signupPassword.type = this.checked ? 'text' : 'password';
+            });
+        }
+        
+        // Handle form submissions
+        const loginForm = document.querySelector('.container');
+        const signUpForm = document.querySelector('.sign_page');
+        
+        // For demonstration purposes, prevent actual form submission
+        if (loginForm) {
+            loginForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('login-email').value;
+                const password = document.getElementById('login-password').value;
+                
+                if (email && password) {
+                    alert('Login successful! (This is just a demo)');
+                } else {
+                    alert('Please fill in all fields');
+                }
+            });
+        }
+        
+        if (signUpForm) {
+            signUpForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const username = document.getElementById('signup-username').value;
+                const email = document.getElementById('signup-email').value;
+                const password = document.getElementById('signup-password').value;
+                const confirmPassword = document.getElementById('signup-confirm').value;
+                
+                if (username && email && password && confirmPassword) {
+                    if (password === confirmPassword) {
+                        alert('Sign up successful! (This is just a demo)');
+                        window.location.href='index.html'
+                    } else {
+                        alert('Passwords do not match');
+                    }
+                } else {
+                    alert('Please fill in all fields');
+                }
+            });
+        }
+    });
+</script>
+</html>

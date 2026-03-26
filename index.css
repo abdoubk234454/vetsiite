@@ -1,0 +1,792 @@
+html,body{
+    scroll-behavior: smooth;
+}
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Seg{oe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(circle, rgb(51, 126, 255), rgb(152, 224, 255));
+    overflow-x: hidden;
+}
+.search{
+    display: flex;
+    flex-direction: row;
+}
+
+/* Header Styles */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.header img {
+    width: 80px;
+    height: 60px;
+    border: 2px solid rgb(0, 25, 252);
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+.header select{
+visibility: hidden;
+}
+.header img:hover {
+    transform: scale(1.1);
+}
+
+.header h1 {
+    font-size: 32px;
+    color: #333;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    margin-left: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+
+nav ul li {
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav ul li:hover {
+    color: #007bff;
+}
+
+nav ul li::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+nav ul li:hover::after {
+    width: 100%;
+}
+
+.header button {
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: #007bff;
+    color: white;
+    font-style: italic;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.3);
+}
+
+.header button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 123, 255, 0.4);
+}
+
+.header button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* Main Content Styles */
+.panel {
+    margin-top: 80px;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.main {
+    margin-top: 40px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+}
+
+.main img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    object-fit: cover;
+    /* High-quality filter effects */
+    filter: contrast(1.1) saturate(1.1) brightness(1.05);
+    /* Add subtle sharpening */
+    image-rendering: -webkit-optimize-contrast;
+    /* Professional look with slight vignette effect */
+    background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 70%);
+}
+
+.main img:hover {
+    transform: scale(1.05);
+    /* Enhanced effect on hover */
+    filter: contrast(1.2) saturate(1.2) brightness(1.1) drop-shadow(0 0 10px rgba(0, 123, 255, 0.3));
+}
+
+/* Section Styles */
+.panel h1 {
+    font-style: italic;
+    font-size: 28px;
+    text-decoration: underline;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.panel p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Contact Section */
+.cont {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.instagram {
+    font-style: italic;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    background: radial-gradient(circle, #2e2d2e, #fff, #4e4536);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.instagram:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.instagram a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.instagram a:hover {
+    color: #007bff;
+}
+
+#img {
+    width: 100px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.instagram:hover #img {
+    transform: scale(1.1);
+}
+
+/* Search Section */
+#info {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+#info input[type="text"] {
+    width: 300px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#info input[type="text"]:focus {
+    border-color: #007bff;
+}
+
+#info button {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#info button:hover {
+    background-color: #0056b3;
+}
+
+/* Login Page Styles */
+.container {
+    margin-left: 300px;
+    margin-top: 100px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+.links{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    column-gap: 80px;
+}
+.container span{
+    font-size: 26px;
+    font-style: oblique;
+    text-decoration: underline;
+}
+.container {
+   left: 10%;
+    width: 400px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px 0px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.container span {
+    position: relative;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.input-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.container input[type="email"],
+.container input[type="password"],
+.container input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    padding-left: 50px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.container input[type="email"]:focus,
+.container input[type="password"]:focus,
+.container input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #007bff;
+    z-index: 2;
+}
+
+.container input[type="checkbox"] {
+   margin-right: 5px;
+width: 15px;
+margin-bottom: 4px;
+border-radius: 50%;    
+transform: scale(1.2);
+}
+
+.container button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.container button:active {
+    transform: translateY(0);
+}
+
+.container div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.container a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.container a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Sign In Page Styles */
+.sign_in {
+    margin-top: 100px;
+      left: 10%;
+
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.sign_in {
+    width: 500px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.sign_in h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.sign_page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sign_page input[type="text"],
+.sign_page input[type="email"],
+.sign_page input[type="password"] {
+    width: 100%;
+    padding: 15px;
+    padding-left: 50px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.sign_page input[type="text"]:focus,
+.sign_page input[type="email"]:focus,
+.sign_page input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.sign_page svg {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    pointer-events: none;
+}
+ #fill{
+    width: 1000px;
+    height: 700px;
+    overflow: scroll;
+    border:solid 3px black;
+    border-radius: 20px 0px;
+    background: radial-gradient(circle ,rgb(127, 218, 248),rgb(6, 66, 179));
+    color: whitesmoke;
+   }
+.sign_page input[type="checkbox"] {
+margin-right: 5px;
+width: 15px;
+margin-bottom: 4px;
+border-radius: 50%;    
+transform: scale(1.2);
+}
+
+.sign_page button {
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.sign_page button:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+.sign_page button:active {
+    transform: translateY(0);
+}
+
+/* Search Results Styles */
+.search-results {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.disease-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 123, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.disease-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.disease-card h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+    font-size: 20px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+.disease-card p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.disease-card strong {
+    color: #333;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+   
+   #fill{
+    width: 500px;
+    height: 500px;
+    overflow: scroll;
+    border:solid 3px black;
+    border-radius: 20px 0px;
+    background: radial-gradient(circle ,rgb(127, 218, 248),rgb(6, 66, 179));
+    color: whitesmoke;
+   }
+    .header {
+        height: 70px;
+        padding: 0 20px;
+        flex-direction: row;
+        justify-content: start;
+    }
+    
+    .header h1 {
+        font-size: 24px;
+        margin-left: 0;
+    }
+    
+  .header ul{
+    visibility: hidden;
+    
+  }
+    .header select{
+        visibility: visible;
+        width: 100px;
+        height: 30px;
+        border: none;
+        background-color: #0056b3;
+     cursor: pointer;
+     margin-left: 120px;
+        color: white;
+    }
+    .header button {
+        margin-right: 50px;
+        width: 100px;
+        height: 35px;
+        font-size: 14px;
+    }
+    
+    .main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    .main p {margin-top: 50px;
+        font-size: 16px;
+        font-style: italic;
+    }
+    
+    .main img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .cont {
+        margin-left: 50px;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+.mobile-nav {
+        display: block;
+        margin-right: auto;
+    }
+    
+    .instagram {
+        display: flex;
+        flex-direction: row;
+        width: 60%;
+        padding: 15px;
+        font-size: 14px;
+        height: 140px;
+    }
+    .instagram a{
+                color: rgb(189, 53, 53);
+
+    }
+    
+    #img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    #info input[type="text"] {
+        width: 350px;
+    }
+    
+    .container, .sign_in {
+     width: 450px;
+height: 500px;
+       margin-left: 0%;
+       margin-right: 0%;   
+  padding: 25px;
+    }
+    #info input[type="text"]{
+        width: 350px;
+       
+    } 
+    #info button{
+width: 80px;
+height: 40px;
+font-size: 16px;
+font-style: italic;
+    }
+    #info{
+flex-direction: column;
+    }
+}
+
+/* Mobile Navigation Styles */
+
+
+/* Mobile Header Navigation Dropdown */
+@media screen and (max-width: 480px) {
+    .header {
+        height: 100px;
+        padding: 10px 15px;
+        position: relative;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 10px;
+    }
+     .header ul{
+    visibility: hidden;
+    
+  }
+    .header select{
+        visibility: visible;
+        width: 100px;
+        height: 30px;
+        border: none;
+        background-color: #0056b3;
+     cursor: pointer;
+     margin-left: 120px;
+        color: white;
+    }
+    
+    .header img {
+        width: 60px;
+        height: 45px;
+        margin-right: auto;
+    }
+    
+    .header h1 {
+        font-size: 20px;
+        margin-left: 0;
+        margin-right: auto;
+    }
+    
+    nav {
+        display: none;
+    }
+   
+   
+    
+    .header button {
+   margin-left: 200px;
+        width: 90px;
+        height: 30px;
+        font-size: 12px;
+    }
+    
+    .main {
+        padding: 15px;
+    }
+    
+    .main p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    
+    .panel h1 {
+        font-size: 24px;
+    }
+    
+    .panel p {
+        font-size: 16px;
+    }
+    
+    .container, .sign_in {
+        padding: 20px;
+        width: 320px;
+    }
+    
+    .container input[type="email"],
+    .container input[type="password"],
+    .container input[type="text"],
+    .sign_page input[type="text"],
+    .sign_page input[type="email"],
+    .sign_page input[type="password"] {
+        font-size: 14px;
+        padding: 12px;
+        padding-left: 45px;
+    }
+    
+    .container button,
+    .sign_page button {
+        font-size: 16px;
+        padding: 12px;
+    }
+    
+    /* Instagram boxes smaller on mobile */
+    .instagram {
+        padding: 12px;
+        font-size: 13px;
+        height: 100px;
+    }
+    
+    #img {
+        width: 70px;
+        height: 70px;
+    }
+}
